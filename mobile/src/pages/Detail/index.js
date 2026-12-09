@@ -29,7 +29,7 @@ export default function Detail() {
     })
   }
   function sendWhatsapp(){
-    Linking.openURL(`whatsapp://send?phone=${incident.whatsapp}&text=${message}`);
+    Linking.openURL(`whatsapp://send?phone=${incident.whatsapp}&text=${encodeURIComponent(message)}`);
   }
 
   return(
@@ -39,7 +39,7 @@ export default function Detail() {
       <View style={styles.header}>
         <Image source={logoImg}/>
 
-        <TouchableOpacity onPress= {() =>{}}onPress={navigateBack}>
+        <TouchableOpacity onPress={navigateBack}>
 
           <Feather name="arrow-left" size={28} color="#E82041"/>
         </TouchableOpacity>
