@@ -1,5 +1,5 @@
 import React from 'react';
-import Global from './global.css'
+import './global.css'
 import Routes from './routes';
 
 
